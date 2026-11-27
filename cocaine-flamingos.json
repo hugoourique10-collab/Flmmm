@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "total_previsto": 125,
+  "verificado_em": "2026-11-27",
+  "fonte_lista": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+  "observacao": "A PowerPyx confirma 125 flamingos de cocaína, mas só publicou 8 até 2026-11-23 (guia em andamento), todos descritos em texto, sem coordenadas. A numeração é a da ordem da fonte, provisória. As outras 117 posições ainda não foram localizadas e não foram inventadas."
+ },
+ "itens": [
+  {
+   "id": "fla-001",
+   "numero": 1,
+   "nome": "Flamingo 1 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "nas docas, sudeste da ilha de Belpoint",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-002",
+   "numero": 2,
+   "nome": "Flamingo 2 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "casas no sudeste da ilha onde flamingos são queimados; em frente à casa branca grande",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-003",
+   "numero": 3,
+   "nome": "Flamingo 3 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "mesmas casas; na esquina da casa branca pequena",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-004",
+   "numero": 4,
+   "nome": "Flamingo 4 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "dentro do contêiner de flamingos em chamas, na praia",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-005",
+   "numero": 5,
+   "nome": "Flamingo 5 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "contêiner em chamas; no chão perto do fogo, ao lado do corpo e da cadeira de camping tombada",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-006",
+   "numero": 6,
+   "nome": "Flamingo 6 · Belpoint",
+   "grupo": "Belpoint",
+   "regiao": "Mariana County",
+   "nota": "contêiner em chamas; sobre o contêiner amarelo na água",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-007",
+   "numero": 7,
+   "nome": "Flamingo 7 · Watson Bay",
+   "grupo": "Watson Bay",
+   "regiao": "Mariana County",
+   "nota": "borda leste da área, canto sudoeste do prédio do motel, cercado de lixo",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  },
+  {
+   "id": "fla-008",
+   "numero": 8,
+   "nome": "Flamingo 8 · La Perle",
+   "grupo": "La Perle",
+   "regiao": "Vice City",
+   "nota": "noroeste do apartamento do Tyrone, no centro do prédio em “C”, térreo",
+   "coordenada": null,
+   "fonte": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "confianca": "regiao"
+  }
+ ]
+}
